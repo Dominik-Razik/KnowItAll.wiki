@@ -1,0 +1,5 @@
+- Select a difficulty on the home screen before starting a quiz
+- Tap on one of the category cards
+- Answer each question by tapping an answer
+- Your score is saved automatically after every answer
+- Visit your profile to view your score or changing your username
