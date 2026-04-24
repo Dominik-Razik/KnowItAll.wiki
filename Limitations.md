@@ -1,0 +1,1 @@
+- App uses OpenTDB which has a rate limit, This limit is hard to hit however if you quickly keep swapping between Trivias you may hit it, Going back to the home and back to a trivia will allow you to see it
