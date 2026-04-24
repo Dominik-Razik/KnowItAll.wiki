@@ -1,0 +1,3 @@
+- Three trivia categories - General Knowledge, Vehicle and Video Games
+- Adjustable difficulty - Easy, Medium and Hard
+- Profile page with persistent username and score history
