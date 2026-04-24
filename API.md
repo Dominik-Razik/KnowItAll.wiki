@@ -1,0 +1,1 @@
+This app uses [OpenTDB](https://opentdb.com/) - a free, open trivia API with no API key needed
