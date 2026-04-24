@@ -1,0 +1,6 @@
+- Ionic 7
+- Angular (Standalone Components)
+- RouterLink
+- HttpClient + RxJS Observables
+- @ionic/storage-angular
+- @capacitor/dialog
